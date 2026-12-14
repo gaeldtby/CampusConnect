@@ -31,7 +31,7 @@ Projet réalisé dans le cadre du module « Conduire et documenter un projet en 
 Prérequis : Python 3.
 
 ```bash
-git clone [URL du dépôt]
+git clone https://github.com/gaeldtby/GAK-CS07.git
 cd campusconnect
 python -m venv venv
 source venv/bin/activate        # Windows : venv\Scripts\activate
@@ -54,7 +54,7 @@ campusconnect/
 
 ## Outils
 
-- **Jira** : Product Backlog, Sprints, suivi (projet CCG6) : [lien Jira]
+- **Jira** : Product Backlog, Sprints, suivi (projet CCG6) : https://gael-tambaye.atlassian.net/jira/software/projects/CCG6/summary?atlOrigin=eyJpIjoiMDg0NDUzYTE0NzAyNDEwOWI5MGNmMmVmNDk5NmIyZDQiLCJwIjoiaiJ9
 - **Confluence** : documentation fonctionnelle, technique et utilisateur : https://gael-tambaye.atlassian.net/wiki/spaces/CampusConn
 - **GitHub** : code source, branches, Pull Requests
 
@@ -74,7 +74,5 @@ campusconnect/
 5. Ne jamais pousser directement sur `main`, ni de mot de passe ou de secret.
 
 ## Équipe
-
-[Noms des membres du groupe 6]
 
 Kerem Uslu, Aleksandrs Dementjevs, Gael Tambaye et Martin Beauchaine
