@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ title or "Événements à venir" }}</h2>
+{% if not title %}
+<form method="get" class="search">
+  <input name="q" value="{{ q }}" placeholder="Rechercher un événement">
+  <button>Rechercher</button>
+</form>
+{% endif %}
+{% for e in events %}
+  <div class="card">
+    <h3>
+      <a href="{{ url_for('event_detail', event_id=e.id) }}">{{ e.name }}</a>
+      <span class="badge {{ 'full' if e.taken >= e.capacity }}">
+        {{ 'Complet' if e.taken >= e.capacity else e.taken ~ '/' ~ e.capacity ~ ' places' }}
+      </span>
+    </h3>
+    <p class="meta">{{ e.date }} — {{ e.location }}</p>
+  </div>
+{% else %}
+  <p>Aucun événement ne correspond.</p>
+{% endfor %}
+{% endblock %}

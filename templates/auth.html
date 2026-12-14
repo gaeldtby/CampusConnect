@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ "Créer un compte" if mode == "signup" else "Connexion" }}</h2>
+<form method="post" class="panel">
+  <label>E-mail <input type="email" name="email" required></label>
+  <label>Mot de passe <input type="password" name="password" required></label>
+  {% if mode == "signup" %}
+  <label>Profil
+    <select name="role">
+      <option value="etudiant">Étudiant</option>
+      <option value="organisateur">Organisateur</option>
+    </select>
+  </label>
+  {% endif %}
+  <button>Valider</button>
+</form>
+{% endblock %}

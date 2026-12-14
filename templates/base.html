@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CampusConnect</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="site">
+  <div class="container">
+    <a class="brand" href="{{ url_for('index') }}">Campus<span>Connect</span></a>
+    <nav>
+      <a href="{{ url_for('index') }}">Événements</a>
+      {% if session.user_id %}
+        {% if session.role == 'etudiant' %}
+          <a href="{{ url_for('my_registrations') }}">Mes inscriptions</a>
+        {% else %}
+          <a href="{{ url_for('new_event') }}">Publier un événement</a>
+        {% endif %}
+        <a href="{{ url_for('logout') }}">Déconnexion ({{ session.email }})</a>
+      {% else %}
+        <a href="{{ url_for('login') }}">Connexion</a>
+        <a href="{{ url_for('signup') }}">Créer un compte</a>
+      {% endif %}
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  {% for m in get_flashed_messages() %}<div class="msg">{{ m }}</div>{% endfor %}
+  {% block content %}{% endblock %}
+</main>
+
+<footer>CampusConnect — Projet Agile, Groupe 6</footer>
+</body>
+</html>

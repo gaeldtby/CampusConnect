@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ event.name }}</h2>
+<p><strong>Date :</strong> {{ event.date }}<br>
+   <strong>Lieu :</strong> {{ event.location }}<br>
+   <strong>Places :</strong> {{ event.taken }}/{{ event.capacity }}</p>
+<p>{{ event.description }}</p>
+
+{% if session.role == 'etudiant' %}
+  {% if registered %}
+    <p>✅ Vous êtes inscrit à cet événement.</p>
+  {% else %}
+    <form method="post" action="{{ url_for('join_event', event_id=event.id) }}">
+      <button>S'inscrire</button>
+    </form>
+  {% endif %}
+{% elif session.role == 'organisateur' and event.organizer_id == session.user_id %}
+  <a href="{{ url_for('edit_event', event_id=event.id) }}">Modifier l'événement</a>
+{% endif %}
+{% endblock %}

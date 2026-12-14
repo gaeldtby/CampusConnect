@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ "Modifier" if event else "Publier" }} un événement</h2>
+<form method="post" class="panel">
+  <label>Nom <input name="name" value="{{ event.name if event }}" required></label>
+  <label>Date <input type="date" name="date" value="{{ event.date if event }}" required></label>
+  <label>Lieu <input name="location" value="{{ event.location if event }}" required></label>
+  <label>Capacité <input type="number" min="1" name="capacity" value="{{ event.capacity if event else 50 }}"></label>
+  <label>Description <textarea name="description" rows="4">{{ event.description if event }}</textarea></label>
+  <button>{{ "Enregistrer" if event else "Publier" }}</button>
+</form>
+{% endblock %}
