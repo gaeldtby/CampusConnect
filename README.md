@@ -60,9 +60,9 @@ campusconnect/
 
 ## Documentation
 
-- Diagramme de cas d'utilisation : (UML/Schéma de cas d'utilisation)
-- Diagramme de classes : [docs/uml/classes.puml](docs/uml/classes.puml)
-- Diagramme de séquence (inscription) : [docs/uml/sequence-inscription.puml](docs/uml/sequence-inscription.puml)
+- Diagramme de cas d'utilisation : [UML/Schéma de cas d'utilisation.png](UML/Schéma%20de%20cas%20d'utilisation.png)
+- Diagramme de classes : [UML/Diagramme de classes.png](UML/Diagramme%20de%20classes.png)
+- Diagramme de séquence : [UML/Diagramme de séquence.png](UML/Diagramme%20de%20s%C3%A9quence.png)
 - Spécifications et guide utilisateur : voir l'espace Confluence ci-dessus.
 
 ## Contribuer
