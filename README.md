@@ -60,10 +60,16 @@ campusconnect/
 
 ## Documentation
 
-- Diagramme de cas d'utilisation : [UML/Schéma de cas d'utilisation.png](UML/Schéma%20de%20cas%20d'utilisation.png)
-- Diagramme de classes : [UML/Diagramme de classes.png](UML/Diagramme%20de%20classes.png)
-- Diagramme de séquence : [UML/Diagramme de séquence.png](UML/Diagramme%20de%20s%C3%A9quence.png)
-- Spécifications et guide utilisateur : voir l'espace Confluence ci-dessus.
+### Diagramme de cas d'utilisation
+![Cas d'utilisation](UML/Sche%CC%81ma%20de%20cas%20d'utilisation.png)
+
+### Diagramme de classes
+![Classes](UML/Diagramme%20de%20classes.png)
+
+### Diagramme de séquence
+![Séquence](UML/Diagramme%20de%20se%CC%81quence.png)
+
+Spécifications et guide utilisateur : voir l'espace Confluence ci-dessus.
 
 ## Contribuer
 
